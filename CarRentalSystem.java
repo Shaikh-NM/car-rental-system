@@ -73,8 +73,6 @@ public class CarRentalSystem {
         Booking booking = new Booking(orderId, car, from, till);
         car.bookings.put(from, booking);
 
-    /** Returns the total trip cost, or -1 if the order is unknown, not started, or already ended. */
-
         LocalDate end = LocalDate.parse(endDate);
         LocalDate effectiveEnd = end.isAfter(b.originalTill) ? end : b.originalTill;
 
